@@ -20,13 +20,13 @@ Bản portable cần WebView2 có sẵn trên Windows 10/11. Dữ liệu của m
 
 ```text
 ZimiBrowser-2.1.6-x64-setup.exe
-04DFC6A7539731C2492203F33E4B47FF9AF2CAF49B3AFACE42DF4A68F08B737F
+0382270E92EF343981F6A1AE410B2C1608F437BC8F4D0BFE7C89175DDB229044
 
 ZimiBrowser-2.1.6-x64.msi
-EDCFAA9AABFB75FF33C75CB2A190108655478BC2E94550F03FB7D64B48951B98
+89CA55DC53AD8D8A2F855C2F57DD4C4B05655A6ADF257AA11EEC70096D3818FD
 
 ZimiBrowser-portable-win-x64.exe
-3F6DC7DEA10F48523B533675B805D26C258A5196DBACFF7A0D5E78EBCFF5766F
+22FF5100A33BE46C4612433BB5C40F0EABB2D2F7AE81B1CF136EAC7889016727
 ```
 
 ## Có gì trong bản này
@@ -34,7 +34,6 @@ ZimiBrowser-portable-win-x64.exe
 - Giao diện mặc định tiếng Việt, thứ tự ngôn ngữ `Tiếng Việt → English → Русский → 中文（简体）`.
 - Đổi tên sản phẩm, identifier `com.zimi.browser`, tiêu đề cửa sổ và thư mục dữ liệu `%APPDATA%\zimibrowser`.
 - Áp logo mẫu **04 – Trình duyệt an toàn** cho icon app, About, README và component trong app.
-- Logo thay bằng thiết kế **chữ Z 3D trong khung khiên**: icon `.ico/.icns/.png` ở mọi kích thước, sidebar, và trang Giới thiệu (bản riêng cho theme sáng/tối).
 - Đóng gói sẵn engine Chromium `158.0.8127.36`, 220 dấu vân tay và manifest offline. Không tải runtime/fingerprint từ CDN khi cài hoặc dùng bình thường.
 - Engine zip được chia thành 4 phần trong source vì GitHub public fork không nhận LFS; `build.rs` tự ghép khi build.
 - Sửa lỗi crash lúc khởi động do plugin updater nhận cấu hình `null`. Cấu hình mới để endpoints rỗng nên app không tự tải bản cập nhật qua mạng.
