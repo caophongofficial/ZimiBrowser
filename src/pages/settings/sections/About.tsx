@@ -51,7 +51,9 @@ export function AboutSection() {
   // copy for a bug report, and the update status; the actions under it.
   return (
     <div className="flex flex-col gap-[10px]">
-      <img src="/zimi-logo.png" alt="ZimiBrowser" className="mb-[10px] h-[56px] w-auto" />
+      {/* One wordmark per theme: the same icon, with the ink its ground needs. */}
+      <img src="/zimi-logo.png" alt="ZimiBrowser" className="mb-[10px] block h-[56px] w-auto shrink-0 self-start dark:hidden" />
+      <img src="/zimi-logo-dark.png" alt="ZimiBrowser" className="mb-[10px] hidden h-[56px] w-auto shrink-0 self-start dark:block" />
       <p className="m-0 text-help text-text-soft-400">{t("settings.aboutBasedOn")}</p>
       <DetailsCard id="about" title="ZimiBrowser">
         <DetailRow id="version" label={t("settings.aboutVersionLabel")} copy={info ? { value: info.current } : undefined}>
