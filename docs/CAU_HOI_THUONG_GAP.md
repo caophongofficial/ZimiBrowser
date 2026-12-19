@@ -1,6 +1,6 @@
 # Câu hỏi thường gặp và lỗi đã từng gặp
 
-Tài liệu này ghi lại các điểm dễ bối rối khi dùng và bảo trì ZimiBrowser 2.1.6. Mục đích là để người mới không phải hỏi lại từ đầu. Các tên kỹ thuật như **Proxy**, **API**, **Cookie**, **WebRTC**, **ShardX** được giữ nguyên.
+Tài liệu này ghi lại các điểm dễ bối rối khi dùng và bảo trì ZimiBrowser 2.1.9. Mục đích là để người mới không phải hỏi lại từ đầu. Các tên kỹ thuật như **Proxy**, **API**, **Cookie**, **WebRTC**, **ShardX** được giữ nguyên.
 
 ## 1. Bản xem trước trên server web và bản app thật khác nhau thế nào?
 
@@ -29,11 +29,11 @@ Sau khi đổi proxy hoặc bật/tắt tiện ích cho hồ sơ, hãy **Dừng*
 
 | File | Dùng khi nào |
 |---|---|
-| `ZimiBrowser-2.1.6-x64-setup.exe` | Bộ cài NSIS, khuyến nghị cho máy cá nhân |
-| `ZimiBrowser-2.1.6-x64.msi` | Bộ cài Windows Installer, phù hợp máy công ty/quản trị |
+| `ZimiBrowser-2.1.9-x64-setup.exe` | Bộ cài NSIS, khuyến nghị cho máy cá nhân |
+| `ZimiBrowser-2.1.9-x64.msi` | Bộ cài Windows Installer, phù hợp máy công ty/quản trị |
 | `ZimiBrowser-portable-win-x64.exe` | Không cài đặt, chạy trực tiếp |
 
-Ba bản có cùng nội dung: giao diện tiếng Việt, logo mới, 220 dấu vân tay, engine offline và không tải runtime từ CDN.
+Ba bản có cùng nội dung: giao diện tiếng Việt, logo mới, 220 dấu vân tay, engine Chrome 159 offline và không tải runtime từ CDN.
 
 Dữ liệu không nằm cạnh file portable mà nằm ở:
 
@@ -173,7 +173,7 @@ src-tauri/bundled/ShardX-Fingerprints.zip
 src-tauri/bundled/runtime-parts/ShardX-Windows.zip.001..004
 ```
 
-GitHub public fork từ chối upload LFS (`can not upload new objects to public fork`), nên engine zip ~206 MB được chia thành 4 phần nhỏ hơn 100 MB. Khi build, `src-tauri/build.rs` tự ghép lại thành `ShardX-Windows.zip` trước khi Rust đọc qua `include_bytes!()`.
+GitHub public fork từ chối upload LFS (`can not upload new objects to public fork`), nên engine zip ~200 MB được chia thành 4 phần nhỏ hơn 100 MB. Khi build, `src-tauri/build.rs` tự ghép lại thành `ShardX-Windows.zip` trước khi Rust đọc qua `include_bytes!()`.
 
 Nếu clone về thấy file zip đã ghép bị thiếu, không cần tải tay: chỉ cần chạy `npm run tauri build`, build script sẽ tạo lại từ 4 phần. Hash đã được kiểm tra khớp 100%.
 
@@ -268,4 +268,4 @@ npm run tauri build
 
 `npm run check` gồm 106 unit test, kiểm tra i18n, contrast và colors. `cargo test` biên dịch được nhưng binary test debug trên máy Windows này gặp `STATUS_ENTRYPOINT_NOT_FOUND` ở khâu chạy; đây là lỗi loader môi trường của test binary, không ảnh hưởng bản release.
 
-Chi tiết từng bản cài và hash SHA-256 xem [release notes](RELEASE_NOTES_v2.1.6.md).
+Chi tiết từng bản cài và hash SHA-256 xem [release notes 2.1.9](RELEASE_NOTES_v2.1.9.md).

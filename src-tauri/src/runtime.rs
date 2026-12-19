@@ -128,7 +128,7 @@ const BUNDLED_FINGERPRINTS: &[u8] = include_bytes!("../bundled/ShardX-Fingerprin
 // Offline build: the Windows engine and its release manifest travel inside
 // the launcher. The install/extract/verify/swap path below is unchanged.
 const BUNDLED_ENGINE: &[u8] = include_bytes!("../bundled/ShardX-Windows.zip");
-const BUNDLED_ENGINE_ETAG: &str = "412509d0526aed347fd25c8e639f8030-25";
+const BUNDLED_ENGINE_ETAG: &str = "c69d04a326f24a5786b743c6eeb11e90-25";
 const BUNDLED_MANIFEST: &str = include_str!("../bundled/runtime.json");
 
 /// An engine descriptor profiles are migrated to.

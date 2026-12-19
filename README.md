@@ -7,6 +7,7 @@ ZimiBrowser là bản Việt hóa và rebrand của **ShardBrowser Launcher**, �
 ## Điểm chính
 
 - Giao diện mặc định: **Tiếng Việt**, thứ tự ngôn ngữ `Tiếng Việt → English → Русский → 中文（简体）`.
+- Bản mới nhất **2.1.9**: engine **Chrome 159**, tự động hoá chạy theo lịch + tab, proxy TLS/UDP, sửa nhiều lỗi dấu vân tay (xem [release notes](docs/RELEASE_NOTES_v2.1.9.md)).
 - Đầy đủ tính năng của ShardBrowser: hồ sơ, proxy, dấu vân tay, tiện ích, dấu trang, tự động hóa, nhóm/đồng bộ, Local API, MCP, Trash.
 - Bản offline: không tải engine/fingerprint từ CDN trong quá trình cài đặt và sử dụng bình thường.
 - Cập nhật thủ công: chạy bộ cài ZimiBrowser mới; ứng dụng không tự kiểm tra cập nhật nền.
@@ -26,7 +27,8 @@ Bản portable cần WebView2 có sẵn trên Windows 10/11. Engine được gi�
 
 - [Hướng dẫn tiếng Việt](docs/HUONG_DAN_NGUOI_DUNG.md)
 - [Câu hỏi thường gặp và lỗi đã gặp](docs/CAU_HOI_THUONG_GAP.md): phân biệt bản preview/app thật, mở cửa sổ hồ sơ, proxy free, Web Store proxy, updater, test fingerprint.
-- [Release notes bản final](docs/RELEASE_NOTES_v2.1.6.md): danh sách artifact và hash SHA-256.
+- [Release notes bản mới nhất 2.1.9](docs/RELEASE_NOTES_v2.1.9.md): danh sách artifact, hash SHA-256 và những gì mới.
+- [Release notes bản 2.1.6](docs/RELEASE_NOTES_v2.1.6.md) (lưu trữ).
 
 Tài liệu gốc của ShardBrowser được giữ tại [docs/README.upstream.md](docs/README.upstream.md) để đối chiếu.
 
@@ -36,7 +38,7 @@ Yêu cầu: Node.js 20+, Rust 1.98+, Visual Studio Build Tools 2022, CMake, NASM
 
 Các công cụ build portable được đặt trong `tools/` và đã được gitignore.
 
-Engine Windows được lưu trong `src-tauri/bundled/runtime-parts/ShardX-Windows.zip.001..004` (~206 MB sau khi ghép). GitHub public fork từ chối upload LFS, nên file lớn được chia thành 4 phần nhỏ hơn 100 MB. `src-tauri/build.rs` tự ghép thành `ShardX-Windows.zip` trước khi Rust đọc; không cần tải tay và không cần Git LFS.
+Engine Windows được lưu trong `src-tauri/bundled/runtime-parts/ShardX-Windows.zip.001..004` (~200 MB sau khi ghép). GitHub public fork từ chối upload LFS, nên file lớn được chia thành 4 phần nhỏ hơn 100 MB. `src-tauri/build.rs` tự ghép thành `ShardX-Windows.zip` trước khi Rust đọc; không cần tải tay và không cần Git LFS.
 
 ```powershell
 npm install

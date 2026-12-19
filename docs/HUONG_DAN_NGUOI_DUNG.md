@@ -4,7 +4,7 @@ Tài liệu ngắn cho người mới. Các tên như **Proxy**, **API**, **Cook
 
 ## 1. Mở ứng dụng
 
-- Chạy `ZimiBrowser-2.1.6-x64-setup.exe`, `ZimiBrowser-2.1.6-x64.msi`, hoặc tệp `ZimiBrowser-portable-win-x64.exe` nếu dùng bản portable.
+- Chạy `ZimiBrowser-2.1.9-x64-setup.exe`, `ZimiBrowser-2.1.9-x64.msi`, hoặc tệp `ZimiBrowser-portable-win-x64.exe` nếu dùng bản portable.
 - Đây là bản offline: công cụ trình duyệt và 220 dấu vân tay đã nằm sẵn trong bộ cài. Lần đầu mở không cần tải từ mạng.
 - Giao diện mặc định là **Tiếng Việt**. Nếu muốn đổi, vào **Cài đặt → Chung → Ngôn ngữ giao diện**.
 - Bản offline không tự kiểm tra cập nhật. Muốn cập nhật, hãy chạy bộ cài ZimiBrowser mới. Engine và dấu vân tay được lấy từ bộ cài, không tải từ CDN.
@@ -75,5 +75,5 @@ Nếu một chuỗi chưa có bản dịch, ứng dụng tự hiển thị bản
 ## 10. Đọc thêm
 
 - [Câu hỏi thường gặp và lỗi đã gặp](CAU_HOI_THUONG_GAP.md)
-- [Release notes bản final với hash SHA-256](RELEASE_NOTES_v2.1.6.md)
+- [Release notes bản 2.1.9 với hash SHA-256](RELEASE_NOTES_v2.1.9.md)
 - [Tài liệu gốc của ShardBrowser](README.upstream.md)
