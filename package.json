@@ -1,7 +1,7 @@
 {
   "name": "zimibrowser",
   "private": true,
-  "version": "2.1.6",
+  "version": "2.1.9",
   "description": "ZimiBrowser — bản Việt hóa của ShardBrowser Launcher",
   "type": "module",
   "scripts": {
